@@ -1,1 +1,4 @@
 # dream_cook_agent
+
+
+Dream-Cook Agent for TikTok is a Python-based tool that automates the creation of TikTok recipe videos from a single ingredient. Given an ingredient like salmon, the agent generates a complete recipe, including step-by-step instructions, a voiceover script, and overlay captions for TikTok-style highlights. It can also fetch images and background music via the Pixabay API (API key required) and combines all elements into a fully-rendered MP4 video. The project leverages Python libraries such as MoviePy for video and audio processing, and Python-dotenv for environment variable management. Each run outputs a JSON file containing the recipe (data/latest_recipe.json) and a TikTok-ready video (videos/<recipe_title>_tiktok.mp4). Dream-Cook Agent is ideal for food creators, bloggers, or anyone looking to quickly generate AI-driven recipe content for social media.
